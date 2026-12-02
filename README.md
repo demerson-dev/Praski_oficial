@@ -1,4 +1,4 @@
-# 🌱 Praski - API REST
+# Praski - API REST
 
 Loja virtual de sementes e fertilizantes desenvolvida como Projeto Integrador do curso de TADS do IFPR, Campus Telêmaco Borba.
 
