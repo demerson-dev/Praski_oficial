@@ -8,7 +8,7 @@ A aplicação é composta por:
 - Um **banco de dados MySQL** (script em `database/schema.sql`);
 - Uma **interface web** que consome a API (páginas em `app/`).
 
-**Integrantes:** Demerson A. Sembraski, João V. da Silva, Phellipe R. Conceição e Victor L. da Silva.
+**Integrantes:** Demerson S. Alves, João V. da Silva, Phellipe R. Conceição e Victor L. da Silva.
 
 ---
 
